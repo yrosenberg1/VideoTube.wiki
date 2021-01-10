@@ -9,20 +9,35 @@ VideoTube, is a YouTube clone, a video-sharing application that allows users to 
 * Users can use a demo account to try the app without signing up.
 * Users have limited access and can't post comments without registering.
 
-# 3) Video upload and playback
+# 3) Video upload and playback (3-4 Days)
+* Logged-in users can upload videos to their account.
+* Users can delete/remove uploaded videos from their own account.
+* Users can't upload or delete videos from other user's accounts.
 
-# 4) Likes/dislikes for videos
 
-# 5) Comments
+# 4) Likes/dislikes for videos (2 Days)
+* Users can like or dislike other user's content.
+* A user can either like or dislike a video, not both.
+* A user can only like or dislike a single video one time.
 
-# 6) Search
+# 5) Comments (2 Days)
+* Users can comment on a video.
+* A user can leave a comment on a video, or as a reply to another user's comment.
+* Comments can be edited or deleted but only by the user who created it. 
 
-# 7) Production README (01/21/2021)
+# 6) Search (2 Days)
+* Users can search for content, with a relevant keyword.
+ 
+# 7) Production README (01/21/2021) (0.5 Days)
 
-# Bonus Feature: Number of plays
+# Bonus Feature: Number of plays (1 day)
+* The video has a counter showing how many views the video has.
 
-# Bonus Feature: Upvotes/downvotes for comments
+# Bonus Feature: Upvotes/downvotes for comments (2 days)
+Users can vote on other user's comments.
 
-# Bonus Feature: Channels and subscriptions
+# Bonus Feature: Channels and subscriptions (2 Days)
+* Users can create channels to put host their videos.
+* Users can subscribe to channels to see updates to those channels on their account feed.
 
 
