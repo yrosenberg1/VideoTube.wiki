@@ -3,5 +3,5 @@ Welcome to the VideoTube wiki!
 # VideoTube Design Documents
 
 * [MVP list](https://github.com/yrosenberg1/VideoTube/wiki/MVP-List)
-* Schema
+* [Schema](https://github.com/yrosenberg1/VideoTube/wiki/Schema)
 
