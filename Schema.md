@@ -37,3 +37,18 @@
 * index on `video_id`
 * index on `user_id`
 * user_id references the users.
+
+# `comments`
+
+|   column name  	| data type 	| details                        	|
+|:--------------:	|-----------	|--------------------------------	|
+| `id`           	| integer   	| not null, primary key          	|
+| `video_id`     	| integer   	| not null, indexed, foreign_key 	|
+| `commenter_id` 	| integer   	| not null, indexed, foreign_key 	|
+| `comment`      	| string    	| not null                       	|
+| `created_at`   	| datetime  	| not null                       	|
+| `updated_at`   	| datetime  	| not null                       	|
+* index on `video_id`
+* index on `commenter_id`
+* `video_id` references videos.
+* `commenter_id` references users.
