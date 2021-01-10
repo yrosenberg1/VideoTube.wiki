@@ -13,6 +13,7 @@
 * index on `username`, unique: `true`
 * index on `email`, unique: `true`
 * index on `session_token`, unique: `true`
+
  # ` videos`
 |  column name  	| data type 	| details                        	|
 |:-------------:	|-----------	|--------------------------------	|
@@ -23,3 +24,16 @@
 | `created_at`  	| datetime  	| not null                       	|
 | `updated_at`  	| datetime  	| not null                       	| 
 * index on `uploader_id`
+
+# ` likes`
+|  column name 	| data type 	| details                        	|
+|:------------:	|-----------	|--------------------------------	|
+| `id`         	| integer   	| not null, primary key          	|
+| `video_id`   	| integer   	| not null, indexed, foreign_key 	|
+| `user_id`    	| integer   	| not null, indexed, foreign_key 	|
+| `like`       	| boolean   	| not null                       	|
+| `created_at` 	| datetime  	| not null                       	|
+| `updated_at` 	| datetime  	| not null                       	|
+* index on `video_id`
+* index on `user_id`
+* user_id references the users.
