@@ -5,9 +5,7 @@
         1: {
           id: 1,
           username: "Bob Loblaw",       
-        },
-       
-
+        }
     },
     videos: {
          1: {
@@ -15,7 +13,7 @@
            uploaderId: 100,
            title: "Some Video",
         description: "a description of the video.", (optional)
-        },
+        }
      
     },
     
@@ -33,9 +31,9 @@
             videoId: 75,
             commenterId: 200,
             comment: "Great content!",
-        },
-    },
-
+        }
+     },
+   },
   ui: {
     loading: true/false,
     video: true/false
