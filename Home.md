@@ -4,4 +4,4 @@ Welcome to the VideoTube wiki!
 
 * [MVP list](https://github.com/yrosenberg1/VideoTube/wiki/MVP-List)
 * [Schema](https://github.com/yrosenberg1/VideoTube/wiki/Schema)
-
+* [Sample State](https://github.com/yrosenberg1/VideoTube/wiki/Sample-State)
