@@ -6,19 +6,20 @@ VideoTube, is a YouTube clone, a video-sharing application that allows users to 
 
 # 2) New account creation, login, and guest/demo login (2 days)
 * Users can register for an account, log-in, and log-out.
-* Users can use a demo account to try the app without signing up.
-* Users have limited access and can't post comments without registering.
+* Users can use a demo account to try the app.
+* Users have limited access and can't upload videos, post comments, or like videos without registering for an account.
 
 # 3) Video upload and playback (3-4 Days)
 * Logged-in users can upload videos to their account.
 * Users can delete/remove uploaded videos from their own account.
 * Users can't upload or delete videos from other user's accounts.
+* Users can change description of video.
 
 
-# 4) Likes/dislikes for videos (2 Days)
+# 4) Likes/dislikes for videos and comments (2 Days)
 * Users can like or dislike other user's content.
-* A user can either like or dislike a video, not both.
-* A user can only like or dislike a single video one time.
+* A user can either like or dislike a video or comment, not both.
+* A user can only like or dislike a single video or comment one time.
 
 # 5) Comments (2 Days)
 * Users can comment on a video.
@@ -26,7 +27,7 @@ VideoTube, is a YouTube clone, a video-sharing application that allows users to 
 * Comments can be edited or deleted but only by the user who created it. 
 
 # 6) Search (2 Days)
-* Users can search for content, with a relevant keyword.
+* Users can search for content, with a relevant keyword, of either a user's account or video title or description.
  
 # 7) Production README (01/21/2021) (0.5 Days)
 
