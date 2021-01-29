@@ -29,7 +29,7 @@ VideoTube, is a YouTube clone, a video-sharing application that allows users to 
 # 6) Search (2 Days)
 * Users can search for content, with a relevant keyword, of either a user's account or video title or description.
  
-# 7) Production README (01/21/2021) (0.5 Days)
+# 7) Production README (01/29/2021) (0.5 Days)
 
 # Bonus Feature: Number of plays (1 day)
 * The video has a counter showing how many views the video has.
